@@ -1,0 +1,92 @@
+.contenedor {
+ width: min(92%, 1120px);
+ margin: 0 auto;
+ padding: 28px 0;
+}
+.encabezado h1 {
+ margin: 0 0 32px;
+ text-align: center;
+ font-size: 32px;
+ line-height: 1.2;
+ color: #0b1020;
+}
+.lista-testimonios {
+ display: flex;
+ flex-direction: column;
+ gap: 46px;
+}
+.tarjeta-testimonio {
+ display: grid;
+ grid-template-columns: 240px 1fr;
+ min-height: 240px;
+ overflow: hidden;
+ background: #ffffff;
+ box-shadow: 0 6px 18px rgba(15, 23, 42, 0.16);
+}
+.imagen-juego {
+ width: 100%;
+ height: 100%;
+ object-fit: cover;
+ display: block;
+}
+.contenido-testimonio {
+ display: flex;
+ flex-direction: column;
+ justify-content: center;
+ align-items: center;
+ padding: 36px 46px;
+ text-align: center;
+}
+.contenido-testimonio h2 {
+ margin: 0 0 12px;
+ font-size: 32px;
+ color: #0b1020;
+}
+.subtitulo {
+ margin: 0;
+ font-size: 20px;
+ color: #111827;
+}
+.linea {
+ width: 150px;
+ height: 2px;
+ margin: 24px 0;
+ background: #d7d7d7;
+}
+.texto {
+ max-width: 680px;
+ margin: 0;
+ font-size: 18px;
+ line-height: 1.55;
+ color: #111827;
+}
+@media (max-width: 768px) {
+ .contenedor {
+ width: min(94%, 560px);
+ padding: 24px 0;
+ }
+ .encabezado h1 {
+ font-size: 26px;
+ }
+ .lista-testimonios {
+ gap: 32px;
+ }
+ .tarjeta-testimonio {
+ grid-template-columns: 1fr;
+ }
+ .imagen-juego {
+ height: 340px;
+ }
+ .contenido-testimonio {
+ padding: 30px 24px;
+ }
+ .contenido-testimonio h2 {
+ font-size: 28px;
+ }
+ .subtitulo {
+ font-size: 18px;
+ }
+ .texto {
+ font-size: 16px;
+ }
+}
